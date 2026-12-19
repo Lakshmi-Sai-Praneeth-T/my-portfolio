@@ -507,7 +507,7 @@ footer {
 
 .back-to-top {
     position: fixed;
-    top: 175px;
+    top: 275px;
     right: 30px;
     bottom: 30px;
     
@@ -767,7 +767,7 @@ footer {
     }
 
     .back-to-top {
-        top: 175px;
+        top: 135px;
         right: 30px;
         bottom: 30px;
         width: 42px;
