@@ -503,13 +503,14 @@ footer {
 }
 
 
-/* BACK TO TOP BUTTON - BOTTOM LEFT */
+/* BACK TO TOP BUTTON - TOP RIGHT */
 
 .back-to-top {
     position: fixed;
-    left: 30px;
-    right: auto;
-    bottom: 30px;
+    top: 95px;
+    right: 30px;
+    bottom: auto;
+    left: auto;
 
     width: 50px;
     height: 50px;
@@ -571,7 +572,6 @@ footer {
     section:not(.home) {
         padding: 70px 30px;
     }
-
 }
 
 
@@ -638,7 +638,6 @@ footer {
     .project-card {
         padding: 22px;
     }
-
 }
 
 
@@ -768,14 +767,14 @@ footer {
     }
 
     .back-to-top {
-        left: 18px;
-        right: auto;
-        bottom: 20px;
+        top: 135px;
+        right: 15px;
+        bottom: auto;
+        left: auto;
         width: 42px;
         height: 42px;
         font-size: 24px;
     }
-
 }
 
 
